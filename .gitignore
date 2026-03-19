@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Generated/scratch files
+design_system_output.txt
+design_system_output_utf8.txt
+
+# Antigravity AI agent config (local dev only)
+.agent/
+.agents/
+metadata.json
